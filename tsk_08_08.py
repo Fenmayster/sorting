@@ -50,7 +50,6 @@ def solve():
         h = int(input_data[idx])
         m = int(input_data[idx+1])
         s = int(input_data[idx+2])
-        # Додаємо час як кортеж
         times.append((h, m, s))
         idx += 3
         
